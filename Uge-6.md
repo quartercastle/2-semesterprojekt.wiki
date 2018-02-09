@@ -11,5 +11,10 @@
 - Samarbejdsaftale
 - Problemstilling
 - Skriv mail til Lone i forhold til kommunikationsplatform og github.
+- Fredagsøl
 
 **Resume:**
+- Vi har udarbejdet Vejlederaftale og Samarbejdsaftale.
+- Vi har forventningsafstemt på tværs af gruppensmedlemmer.
+- Vi har haft først vejledermøde med Lone.
+- Skrevet mail til Lone i forhold til kommunikationsplatform og github.
