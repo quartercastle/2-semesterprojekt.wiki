@@ -10,5 +10,6 @@
 - Vejlederaftale
 - Samarbejdsaftale
 - Problemstilling
+- Skriv mail til Lone i forhold til kommunikationsplatform og github.
 
 **Resume:**
