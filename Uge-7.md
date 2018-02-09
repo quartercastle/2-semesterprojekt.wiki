@@ -1,7 +1,7 @@
 # Tirsdag
 
 **Lokation:**
-- 
+- Grupperum 2.075 Ø29-609a-3
 
 **Forberedelse:**
 - Læs dette projektcase, samt dette [dokument](https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf)
@@ -14,7 +14,7 @@
 # Onsdag
 
 **Lokation:**
-- 
+- Grupperum 2.075 Ø29-609a-3
 
 **Forberedelse:**
 - 
