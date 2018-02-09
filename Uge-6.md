@@ -8,5 +8,6 @@
 **Dagsorden:**
 - Vejlederaftale
 - Samarbejdsaftale
+- Problemstilling
 
 **Resume:**
