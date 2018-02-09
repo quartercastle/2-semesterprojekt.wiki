@@ -11,7 +11,7 @@
 - Samarbejdsaftale
 - Problemstilling
 - Skriv mail til Lone i forhold til kommunikationsplatform og github.
-- Fredagsøl
+- Fredagsøl 🍻 
 
 **Resume:**
 - Vi har udarbejdet Vejlederaftale og Samarbejdsaftale.
