@@ -4,7 +4,7 @@
 - Grupperum 2.077
 
 **Forberedelse:**
-- Læs dette projektcase, samt dette [dokument](https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf)
+- Læs projektcase, samt dette [dokument](https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf)
 
 **Dagsorden:**
 - Problemstilling
