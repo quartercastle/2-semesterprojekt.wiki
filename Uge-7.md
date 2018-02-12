@@ -8,6 +8,7 @@
 
 **Dagsorden:**
 - Problemstilling
+- Installer editorconfig plugin i NetBeans
 
 **Resume:**
 
