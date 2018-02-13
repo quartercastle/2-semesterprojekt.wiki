@@ -11,6 +11,10 @@
 - Installer editorconfig plugin i NetBeans
 
 **Resume:**
+- Brainstorm i forhold til problemstillinger
+- Vi har skrevet et udkast til vores problemstilling
+- Vi har skrevet om Formål og mål, Forventede resultater og gruppens motivation.
+- Victor var ikke tilstede (Har meldt afbud)
 
 # Onsdag
 
@@ -18,7 +22,7 @@
 - Grupperum
 
 **Forberedelse:**
-- 
+- Få mindst 8 timer søvn. 😄
 
 **Dagsorden:**
 - Problemstilling
