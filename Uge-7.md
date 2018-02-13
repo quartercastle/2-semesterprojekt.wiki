@@ -13,7 +13,7 @@
 **Resume:**
 - Brainstorm i forhold til problemstillinger
 - Vi har skrevet et udkast til vores problemstilling
-- Vi har skrevet om Formål og mål, Forventede resultater og gruppens motivation.
+- Vi har skrevet Introduktion, Formål og mål, Forventede resultater og gruppens motivation.
 - Victor var ikke tilstede (Har meldt afbud)
 - Vi har sat editorconfig op i NetBeans
 
