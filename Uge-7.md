@@ -29,9 +29,25 @@
 - Problemstilling
 - Skriv dagsorden til Lone i forhold til vejledningsmøde
 
+**Resume:**
+- Vi har tilrettet projektforslag
+- Skrevet agenda til Lone.
+
+# Fredag
+
+**Lokation:**
+- Grupperum TEK-27-508-3
+
+**Forberedelse:**
+- Ingen
+
+**Dagsorden:**
+- Vejledermøde
+
 **Spørgsmål Lone:**
 - I hvilket omfang er implementeringen af systemet?
 - Er vores problemstilling ok? Skal den være i forhold EG Team Online eller i forhold til sensum udred?
 - Gennemgang af projektforslag?
 
 **Resume:**
+
