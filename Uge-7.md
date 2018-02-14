@@ -30,7 +30,7 @@
 - Skriv dagsorden til Lone i forhold til vejledningsmøde
 
 **Spørgsmål Lone:**
-- Hvilket omfang er implementeringen af systemet?
+- I hvilket omfang er implementeringen af systemet?
 - Er vores problemstilling ok? Skal den være i forhold EG Team Online eller i forhold til sensum udred?
 - Gennemgang af projektforslag?
 
