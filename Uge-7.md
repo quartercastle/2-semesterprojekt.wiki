@@ -49,5 +49,7 @@
 - Er vores problemstilling ok? Skal den være i forhold EG Team Online eller i forhold til sensum udred?
 - Gennemgang af projektforslag?
 
+**Referat af møde:**
+
 **Resume:**
 
