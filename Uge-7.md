@@ -65,3 +65,11 @@
 - Holdt vejledermøde
 
 **Status:**
+
+**Deltagere**
+- Niclas Johansen
+- Frederik Kvartborg
+- Jeppe Niemann
+- Victor Gram
+- Mads Due
+- Lasse Marquardt 
