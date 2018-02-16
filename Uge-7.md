@@ -53,7 +53,7 @@
 - I hvilket omfang er implementeringen af systemet?
 	- Vi skal komme med et forslag på hvad vi vil arbejde med.
 	- Vi må gerne koncentrere os om 1 punkt men også flere. Sagsvurderingen er måske den allerbedste at tage fat i.
-	- Er vores problemstilling ok? Skal den være i forhold EG Team Online eller i forhold til sensum udred?
+- Er vores problemstilling ok? Skal den være i forhold EG Team Online eller i forhold til sensum udred?
 	- Problemstilling må gerne handle om hvad er vigtigst for virksomheden og os.
 	- En verbal fremstilling af vores spørgsmål lige nu.
 	- Se om vi kan indsnævre vores spørgsmål lidt, og prøv så at bred det ud verbalt i vores problemstilling.
