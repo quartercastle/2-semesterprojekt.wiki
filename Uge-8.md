@@ -1,7 +1,7 @@
 # Onsdag
 
 **Lokation:**
-- Grupperom
+- Grupperum
  
 **Forberedelse:**
 - ingen
