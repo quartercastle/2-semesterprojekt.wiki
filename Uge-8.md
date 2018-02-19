@@ -1,9 +1,11 @@
 # Onsdag
 
 **Lokation:**
-- Grupperom 
+- Grupperom
+ 
 **Forberedelse:**
 - ingen
+
 **Dagsorden:**
 
 **Resume:**
