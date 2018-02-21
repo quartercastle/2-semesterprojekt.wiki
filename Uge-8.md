@@ -12,7 +12,9 @@
 - PESTEL og Porters Five Forces analyse af EG Team Online
 
 **Resume:**
-
+- Vi har forbedret vores problemstilling ud fra kritikken fra sidste vejledere møde.
+- Vi har forbedret vores formål og mål ud fra kritikken fra sidste vejledere møde.   
+- Vi Har tilføjet et punkt for brændslukning i vores samarbejdes kontrakt. 
 # Fredag
 
 **Lokation:**
