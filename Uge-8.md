@@ -20,7 +20,11 @@
 **Lokation:**
 
 **Forberedelse:**
+
 - Ingen
+
 **Dagsorden:**
+
 - Diskuter vores projektforslag. 
+
 **Resume:**
