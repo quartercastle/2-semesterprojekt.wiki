@@ -5,6 +5,7 @@ CEO of the week MDK
 - Grupperum
 
 **Forberedelse:**
+- Ingen
 
 **Dagsorden:**
 - Business canvas model
