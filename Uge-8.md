@@ -45,15 +45,16 @@
 - Status som fast punkt i agenda 
 
 - Direkte link til Github når vi sender referat og dagsorden. 
+- Ingen vejledning i uge 9
 
 
 
 **Resume:**
 - Møde afholdt. 
 - Tilstedeværende: 
-Jeppe
-Victor
-Mads 
-Frederik 
-Niclas 
+Jeppe,
+Victor,
+Mads,
+Frederik, 
+Niclas, 
 Lasse 
