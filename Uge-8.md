@@ -15,6 +15,7 @@
 - Vi har forbedret vores problemstilling ud fra kritikken fra sidste vejledere møde.
 - Vi har forbedret vores formål og mål ud fra kritikken fra sidste vejledere møde.   
 - Vi Har tilføjet et punkt for brændslukning i vores samarbejdes kontrakt. 
+
 # Fredag
 
 **Lokation:**
@@ -27,4 +28,32 @@
 
 - Diskuter vores projektforslag. 
 
+**Referat:** 
+- Introduktion skal introducere projekt og case, og gøre dette i større bredde end problemstillingen
+
+- Problemstilling fremstilles som sammenhængende, verbal form.
+
+- Formål og mål: Formål skrives på forretningsmæssigt niveau
+- Mål skrives i punktform - formål gør _ikke_. 
+
+- Motivation ok.  
+
+- Brandslukningsklausul i samarbejdsaftale ok. 
+
+- Agenda til vejledermøder sendes senest onsdag kl. 12 
+
+- Status som fast punkt i agenda 
+
+- Direkte link til Github når vi sender referat og dagsorden. 
+
+
+
 **Resume:**
+- Møde afholdt. 
+- Tilstedeværende: 
+Jeppe
+Victor
+Mads 
+Frederik 
+Niclas 
+Lasse 
