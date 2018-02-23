@@ -1,7 +1,7 @@
 # Tirsdag
 
 **Lokation:**
-Grupperum
+- Grupperum
 
 **Forberedelse:**
 
