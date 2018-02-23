@@ -13,6 +13,18 @@ CEO of the week MDK
 
 **Resume:**
 
+# Onsdag
+
+**Lokation:**
+- Grupperum
+
+**Forberedelse:**
+
+**Dagsorden:**
+- Brugsmønstermodel
+
+**Resume:**
+
 # Fredag
 
 **Lokation:**
