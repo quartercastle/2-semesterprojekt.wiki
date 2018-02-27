@@ -12,6 +12,7 @@ CEO of the week MDK
 - Brugsmønstermodel
 
 **Resume:**
+- Udarbejdelse af business canvas
 
 # Onsdag
 
