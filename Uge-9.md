@@ -20,11 +20,13 @@ CEO of the week MDK
 - Grupperum
 
 **Forberedelse:**
+- Ingen
 
 **Dagsorden:**
 - Brugsmønstermodel
 
 **Resume:**
+- Udarbejdelse af overordnet brugsmønstermodel
 
 # Fredag
 
