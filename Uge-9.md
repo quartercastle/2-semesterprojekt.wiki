@@ -30,9 +30,10 @@
 # Fredag
 
 **Lokation:**
-
+- Online
 **Forberedelse:**
-
+- Ingen
 **Dagsorden:**
-
+- Spørgsmål til EG Team Online
 **Resume:**
+- Udarbejdelse af spørgsmål
