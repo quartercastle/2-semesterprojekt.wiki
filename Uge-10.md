@@ -11,12 +11,17 @@
 - Rette projektforslag ift. Lone's kommentarer
 
 **Resume:**
+- Vi har arbejdet i hver vores grupper på Pestel, Porters five forces, SWOT analyse og Graden af usikkerhed.
+
 
 # Onsdag
 
 **Lokation:**
+- Grupperum
 
 **Forberedelse:**
+- Skriv mail til Lone før kl 12
+- Rette projektforslag ift. Lone's kommentarer
 
 **Dagsorden:**
 
