@@ -35,4 +35,7 @@
 
 **Dagsorden:**
 
+**Spørgsmål til Lone**
+- 
+
 **Resume:**
