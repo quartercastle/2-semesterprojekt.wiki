@@ -35,7 +35,8 @@
 
 **Dagsorden:**
 
-**Spørgsmål til Lone**
+**Mødedagsorden**
+- Status
 - Projektforslag
 
 **Resume:**
