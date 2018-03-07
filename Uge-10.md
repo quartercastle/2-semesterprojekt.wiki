@@ -36,6 +36,6 @@
 **Dagsorden:**
 
 **Spørgsmål til Lone**
-- 
+- Projektforslag
 
 **Resume:**
