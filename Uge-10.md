@@ -43,4 +43,23 @@
 - Analyse af fokusområder
 
 
+**Referat**
+- Gennemgang af status i forhold til sidste gang
+- Omverdensanalyse rettes til, nu hvor vi har set sammenfatning i OL - mere dybdegående 
+- Tilføj skriftlighed til næste uges dagsorden 
+- Eksperimenter iterativt med projektafgrænsning. Arbejde frem mod komplet afgrænsning som afslutning af inceptionsfase
+- Review-aflevering af inceptiondokument d. 19. kl. 16, skal være hvad vi selv mener er et færdigt produkt. Professionelt review, i modsætning til normal arbejdsgang i GSE journaler
+- Få lagt plan for inceptionsfasen, så vi har overblik over det arbejde vi skal have udført
+- Start med at identificere pakker (faser) i systemet
+- Kig på svar og spørgsmål fra Lone's opfølgende spørgsmål til E.G.
+- Voksenudredningsmetoden ikke nødvendigvis helt dækkende omkring mængden af aktører i systemet. 
+
 **Resume:**
+Tilstedeværende: 
+- Victor (ordfører/referent)
+- Mads 
+- Lasse 
+- Frederik 
+- Niclas 
+Fraværende: 
+- Jeppe (sygdom)
