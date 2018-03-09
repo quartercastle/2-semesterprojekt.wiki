@@ -1,3 +1,4 @@
+CEO of the week: VGT
 # Tirsdag
 
 **Lokation:**
