@@ -32,7 +32,7 @@ CEO of the week: FKA
 # Fredag
 
 **Lokation:**
-- Grupperum
+- Grupperum pavillion
 
 **Forberedelse:**
 - Skriv på uddelegeret afsnit
