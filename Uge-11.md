@@ -9,8 +9,8 @@ CEO of the week: FKA
 - Læs op på voksenudrednings dokumentet, sagsåbning og sagsvurdering.
 
 **Dagsorden:**
-- Domænemodel
 - Detaljeret brugsmønster for Sagsåbning og Sagsvurdering.
+- Domænemodel
 - Overordnet beskrivelse af supplerende krav
 - Uddeleger afsnit af inceptionsdokument
 
