@@ -39,4 +39,8 @@
 - Status
 - Projektforslag
 
+**Mødedagsorden tilføjelser efter afsendt agenda** 
+- Analyse af fokusområder
+
+
 **Resume:**
