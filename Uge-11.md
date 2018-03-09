@@ -22,6 +22,7 @@ CEO of the week: FKA
 - Grupperum pavillion
 
 **Forberedelse:**
+- Skriv på uddelegeret afsnit
 
 **Dagsorden:**
 - Skriv på inceptionsdokument
