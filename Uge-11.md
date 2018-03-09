@@ -32,11 +32,16 @@ CEO of the week: FKA
 # Fredag
 
 **Lokation:**
+- Grupperum
 
 **Forberedelse:**
+- Skriv på uddelegeret afsnit
 
 **Dagsorden:**
+- Sammensætter inceptionsdokument
+- Skriver resterende afsnit som konklusion
 - Status 
 - Skriftlighed
+- Vejledermøde
 
 **Resume:**
