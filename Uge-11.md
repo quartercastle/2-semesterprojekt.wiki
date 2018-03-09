@@ -15,5 +15,7 @@
 **Forberedelse:**
 
 **Dagsorden:**
+- Status 
+- Skriftlighed
 
 **Resume:**
