@@ -1,3 +1,5 @@
+CEO of the week: FKA
+
 # Mandag
 
 **Lokation:**
