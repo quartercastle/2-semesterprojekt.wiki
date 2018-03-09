@@ -22,6 +22,7 @@ CEO of the week: FKA
 - Grupperum pavillion
 
 **Forberedelse:**
+- Skriv mail til Lone før kl 12
 - Skriv på uddelegeret afsnit
 
 **Dagsorden:**
