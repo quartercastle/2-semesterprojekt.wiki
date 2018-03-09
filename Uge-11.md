@@ -12,6 +12,7 @@ CEO of the week: FKA
 - Domænemodel
 - Detaljeret brugsmønster for Sagsåbning og Sagsvurdering.
 - Overordnet beskrivelse af supplerende krav
+- Uddeleger afsnit af inceptionsdokument
 
 **Resume:**
 
