@@ -1,13 +1,5 @@
 CEO of the week: FKA
 
-# Mandag
-
-**Lokation:**
-
-**Forberedelse:**
-
-**Dagsorden:**
-
 # Tirsdag
 
 **Lokation:**
