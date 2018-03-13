@@ -21,6 +21,10 @@ CEO of the week: FKA
 - Mads: Supplerende krav
 - Victor: Businesscase og resourser
 - Frederik: Businesscase og resourser
+- Vi har uddelegeret afsnit.
+- Vi har udarbejdet brugsmønstermodel for Sagsåbning og Sagsvurdering.
+- Vi har lavet udkast til domænemodel
+- Vi har udarbejdet en overordnet liste med supplerendekrav. 
 
 # Onsdag
 
