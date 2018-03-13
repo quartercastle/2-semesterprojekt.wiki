@@ -19,8 +19,8 @@ CEO of the week: FKA
 - Jeppe: Prioritering
 - Lasse: Metode i elaborationsfasen
 - Mads: Supplerende krav
-- Victor: Businesscase og resurser
-- Frederik: Businesscase og resurser
+- Victor: Businesscase og resourser
+- Frederik: Businesscase og resourser
 
 # Onsdag
 
