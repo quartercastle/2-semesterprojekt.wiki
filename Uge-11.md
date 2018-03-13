@@ -15,6 +15,12 @@ CEO of the week: FKA
 - Uddeleger afsnit af inceptionsdokument
 
 **Resume:**
+- Niclas: Forretningsområdet og eksisterende løsninger
+- Jeppe: Prioritering
+- Lasse: Metode i elaborationsfasen
+- Mads: Supplerende krav
+- Victor: Businesscase og resurser
+- Frederik: Businesscase og resurser
 
 # Onsdag
 
