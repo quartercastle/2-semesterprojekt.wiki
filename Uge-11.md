@@ -40,6 +40,10 @@ CEO of the week: FKA
 - Skriv på inceptionsdokument
 
 **Resume:**
+- Vi har skrevet vejledermøde dagsorden og sendt en mail til Lone.
+- Vi har arbejdet på domænemodel.
+- Vi har arbejdet på detaljeret brugsmønstermodel.
+- Vi har arbejdet på uddelegeret afsnit til vores inceptionsdokument.
 
 # Fredag
 
