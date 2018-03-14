@@ -25,6 +25,7 @@ CEO of the week: FKA
 - Vi har udarbejdet brugsmønstermodel for Sagsåbning og Sagsvurdering.
 - Vi har lavet udkast til domænemodel
 - Vi har udarbejdet en overordnet liste med supplerendekrav. 
+- Alle var tilstede.
 
 # Onsdag
 
