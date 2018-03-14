@@ -61,6 +61,7 @@ Tilstedeværende:
 - Mads 
 - Lasse 
 - Frederik 
-- Niclas \n
+- Niclas 
+
 Fraværende: 
 - Jeppe (sygdom)
