@@ -44,6 +44,7 @@ CEO of the week: FKA
 - Vi har arbejdet på domænemodel.
 - Vi har arbejdet på detaljeret brugsmønstermodel.
 - Vi har arbejdet på uddelegeret afsnit til vores inceptionsdokument.
+- Alle var tilstede.
 
 # Fredag
 
