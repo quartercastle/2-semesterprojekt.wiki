@@ -56,4 +56,10 @@ CEO of the week: FKA
 - Skriftlighed
 - Vejledermøde
 
+**Vejledermøde:**
+- Status
+- Skriftlighed
+- Domænemodel
+- Inceptionsdokument
+
 **Resume:**
