@@ -59,7 +59,7 @@ CEO of the week: FKA
 - Skriver resterende afsnit som konklusion
 - Status 
 - Skriftlighed
-- Vejledermøde
+- ~~Vejledermøde~~
 
 **Vejledermøde:**
 - Status
