@@ -61,10 +61,14 @@ CEO of the week: FKA
 - Skriftlighed
 - ~~Vejledermøde~~
 
-**Vejledermøde:**
-- Status
-- Skriftlighed
-- Domænemodel
-- Inceptionsdokument
+~~**Vejledermøde:**~~
+- ~~Status~~
+- ~~Skriftlighed~~
+- ~~Domænemodel~~
+- ~~Inceptionsdokument~~
 
 **Resume:**
+- Opdateret domæne model.
+- Samlet inceptionsdokument, skrevet på fælles afsnit.
+- Vejledermøde aflyst da Lone var syg.
+- Alle var tilsede
