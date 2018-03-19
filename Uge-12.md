@@ -9,6 +9,7 @@ CEO of the week: Lasse
 - Læs op på tjekliste til elaborationsfasen (hvis der når at komme et dokument op på blackboard)
 
 **Dagsorden:**
+- Skriv mail til Lone omkring vejledningsmøde
 - Hvis vi ikke hare fået mere info omkring hvad vi skal er der måske ingen grund til at mødes, aftales nærmere tirsdag.
 
 **Resume:**
