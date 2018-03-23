@@ -21,4 +21,5 @@ Arbejde med udleveret review opgaver af inceptionsdokumentet
 - 15. Ingen kommentarer.
 - 16. Relation til sag og Indsats skal være 1. til mange.
 - 17. Savner overskuelighed i liste (kunne være tabel), beskriv hvorfor MOSCOW er valgt. (RUB)
-- 18. 
+- 18. Metode i elaborationsfasen er skrevet godt.
+- 19. Ingen kommentarer.
