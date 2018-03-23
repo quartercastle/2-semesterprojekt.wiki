@@ -23,3 +23,4 @@ Arbejde med udleveret review opgaver af inceptionsdokumentet
 - 17. Savner overskuelighed i liste (kunne være tabel), beskriv hvorfor MOSCOW er valgt. (RUB)
 - 18. Metode i elaborationsfasen er skrevet godt.
 - 19. Ingen kommentarer.
+- Bilag, SWOT er lidt for let beskrevet, mangler svagheder. De enkle ting skal beskrives bedre fx (Styrker).
