@@ -4,7 +4,7 @@ Arbejde med udleveret review opgaver af inceptionsdokumentet
 ### Review
 - Skal gennemlæses bedre før aflevering
 
-0. forside. Side Title skal være inceptionsdokument
+0. Side Title skal være inceptionsdokument
 1. Ikke noget
 2. Indledningen, ikke henvise til projektforslag men skriv det ind i stedet.
 	- Mål skal beskrives bedre
@@ -25,3 +25,5 @@ Arbejde med udleveret review opgaver af inceptionsdokumentet
 18. Metode i elaborationsfasen er skrevet godt.
 19. Ingen kommentarer.
 20. Bilag, SWOT er lidt for let beskrevet, mangler svagheder. De enkle ting skal beskrives bedre fx (Styrker).
+
+Overholder kriterier, godkendt!!!
