@@ -13,6 +13,9 @@ Arbejde med udleveret review opgaver af inceptionsdokumentet
 6. Der savnes beskrivelse af de andre virksomheder.
 7. Ingen kommentarer, go konklusion.
 8. God brugsmønstermodel.
+	- Bedre indledning til krav specifikation.
+	- Skal være supplerende krav.
+	- Skal prioteres på anden efter forretningsmæssig betydning. 
 9. Ingen yderligere kommentarer, brugsmønster aktør i diagram matcher ikke med beskrivelse (Borger, pårørende), Primær og sekundær aktør.
 10. Godt det er sat op i tabel, specialist kan beskrives bedre.
 11. Ingen kommentarer.
