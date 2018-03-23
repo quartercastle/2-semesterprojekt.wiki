@@ -3,8 +3,8 @@ Arbejde med udleveret review opgaver af inceptionsdokumentet
 
 ### Review
 - Skal gennemlæses bedre før aflevering
-- forside. Side Title skal være inceptionsdokument
 
+0. forside. Side Title skal være inceptionsdokument
 1. Ikke noget
 2. Indledningen, ikke henvise til projektforslag men skriv det ind i stedet.
 	- Mål skal beskrives bedre
