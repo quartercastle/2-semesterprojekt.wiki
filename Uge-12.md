@@ -26,4 +26,4 @@ Arbejde med udleveret review opgaver af inceptionsdokumentet
 19. Ingen kommentarer.
 20. Bilag, SWOT er lidt for let beskrevet, mangler svagheder. De enkle ting skal beskrives bedre fx (Styrker).
 
-Overholder kriterier, godkendt!!!
+Opfylder kriterier, men skal gennemlæses, godkendt!!!
