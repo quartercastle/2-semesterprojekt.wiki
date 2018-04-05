@@ -9,6 +9,7 @@
 - Gennemgang af inceptionsdokument
 
 **Resume:**
+- Vi har fikset inceptionsdokument, udfra det feedback vi fik til reviewet.
 
 # Fredag
 
