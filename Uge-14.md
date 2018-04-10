@@ -14,9 +14,12 @@
 # Fredag
 
 **Lokation:**
+- SDU
 
 **Forberedelse:**
 
 **Dagsorden:**
+- Gennemgang af Scrum med Lone
 
 **Resume:**
+- Lone forklarede hvordan scrum kan bruges med UP
