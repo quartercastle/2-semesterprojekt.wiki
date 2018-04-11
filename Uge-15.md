@@ -14,16 +14,18 @@
 # Onsdag
 
 **Lokation:**
-- Hos Frederik Måske
+- Hos Frederik
 
 **Forberedelse:**
 
 **Dagsorden:**
 - Lav spørgsmål til på fredag.
 - Lav detaljeret brugsmønster til produkt backlog.
+- Tidsestimer detaljeret brugsmønster.
 
 **Resume:**
-- 
+- Vi har lavet detaljeret brugsmønster til vores backlog.
+
 
 # Fredag
 
