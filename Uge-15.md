@@ -19,6 +19,7 @@
 **Forberedelse:**
 
 **Dagsorden:**
+- Lav spørgsmål til på fredag.
 - Lav detaljeret brugsmønster til produkt backlog.
 
 **Resume:**
