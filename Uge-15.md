@@ -25,6 +25,8 @@
 
 **Resume:**
 - Vi har lavet detaljeret brugsmønster til vores backlog.
+- Vi har estimeret opgaver.
+- Vi har uddelegeret opgaver til på mandag.
 
 
 # Fredag
@@ -33,6 +35,7 @@
 -
 
 **Forberedelse:**
+- Forberede spørgsmål
 
 **Dagsorden:**
 - 
