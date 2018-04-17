@@ -1,13 +1,19 @@
 # Tirsdag
 **Lokation:**
+- Discord
 
 **Forberedelse:**
 
 **Dagsorden:**
 
-Resume:
 
 # Onsdag
+**Lokation:**
+- barakkerne
+
+**Forberedelse:**
+
+**Dagsorden:**
 
 **Agenda til vejledermøde:**
 - Dokumentation af Scrum, f.eks. Sprint backlogs
