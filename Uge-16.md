@@ -1,21 +1,14 @@
-Mandag
-Lokation:
+# Tirsdag
+**Lokation:**
 
-Forberedelse:
+**Forberedelse:**
 
-Dagsorden:
+**Dagsorden:**
 
 Resume:
 
-Fredag
-Lokation:
+# Onsdag
 
-Forberedelse:
-
-Dagsorden:
-
-Agenda til vejledermøde: 
+**Agenda til vejledermøde:**
 - Dokumentation af Scrum, f.eks. Sprint backlogs
 - Rapporten - hvad skal i den? 
-
-Resume:
