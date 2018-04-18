@@ -44,10 +44,17 @@
   - Anvendt teori, når teori bruges skal den også forklares. Det kan være indledende forklaring eller beskrives undervejes
   - Vigtigt at udvælge hvad der er med i rapporten og hvad der er i bilag. Der er ikke plads til alle artefakter.
   
+# Fredag
 
-Jeppe - Role , User
-Niclas - Citizen , Address
-Viktor - Log , Case
-Mads - Company , Participant
-Lasse - Effort , Offer
-Frederik - Paragaph , Service
+**Lokation:**
+- Grupperum
+
+**Forberedelse:**
+- Jeppe - Role , User
+- Niclas - Citizen , Address
+- Victor - Log , Case
+- Mads - Company , Participant
+- Lasse - Effort , Offer
+- Frederik - Paragaph , Service
+
+**Dagsorden:**
