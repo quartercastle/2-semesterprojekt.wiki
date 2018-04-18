@@ -31,5 +31,16 @@
 - Feedback
   - Generalt: en flot rapport, som kommer godt omkring.
   - Alle hovedafsnit kan have en indledning og afslutning.
-  - Redegøre for begreber 
-  - Mangler referancer
+  - Redegøre for begreber.
+  - Mangler referancer.
+  - Bedre til at beskrive diagrammer. Brug diagrammet som illutration af systemet.
+  - Inkluder fagligforståelse i tekst.
+- Rapporten
+  - Burndown chart kun for sprint.
+  - Ved første aflevering af rapport afleveres ikke en færdig rapport.
+  - Indledningens indhold bygger på projektforslag. Man skal ikke være tro med projektforslaget.
+  - Konklussion er svar på indledningen.
+  - Evaluering er svar på fremgangsmåde og planlægning.
+  - Anvendt teori, når teori bruges skal den også forklares. Det kan være indledende forklaring eller beskrives undervejes
+  - Vigtigt at udvælge hvad der er med i rapporten og hvad der er i bilag. Der er ikke plads til alle artefakter.
+  
