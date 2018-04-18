@@ -59,4 +59,4 @@
 
 **Dagsorden:**
 - Dokumenter første sprint
-- Planlæg næste print
+- Planlæg næste sprint
