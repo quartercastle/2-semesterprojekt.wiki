@@ -58,3 +58,5 @@
 - Frederik - Paragaph , Service
 
 **Dagsorden:**
+- Dokumenter første sprint
+- Planlæg næste print
