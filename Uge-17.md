@@ -8,7 +8,17 @@
 
 **Resume:**
 
-# Fredag
+# Onsdag
+
+**Lokation:**
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Resume:**
+
+# Torsdag
 
 **Lokation:**
 
