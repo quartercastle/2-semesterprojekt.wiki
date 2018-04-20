@@ -16,6 +16,7 @@
 **Forberedelse:**
 
 **Dagsorden:**
+- Vejlednings møde
 
 **Resume:**
 
