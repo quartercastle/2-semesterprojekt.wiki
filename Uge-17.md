@@ -5,7 +5,8 @@
 **Forberedelse:**
 
 **Dagsorden:**
-
+- Påbegynd sprint 
+ 
 **Resume:**
 
 # Onsdag
