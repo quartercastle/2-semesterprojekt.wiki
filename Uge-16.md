@@ -58,5 +58,6 @@
 - Frederik - Paragaph , Service
 
 **Dagsorden:**
+- Github commit
 - Dokumenter første sprint
 - Planlæg næste sprint
