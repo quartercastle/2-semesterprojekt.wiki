@@ -1,7 +1,7 @@
 # Tirsdag
 
 **Lokation:**
-- Uni
+- Uni kl 8
 
 **Forberedelse:**
 
