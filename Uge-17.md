@@ -1,7 +1,7 @@
 # Tirsdag
 
 **Lokation:**
-
+- Uni
 **Forberedelse:**
 
 **Dagsorden:**
@@ -12,7 +12,7 @@
 # Onsdag
 
 **Lokation:**
-
+- Uni
 **Forberedelse:**
 
 **Dagsorden:**
