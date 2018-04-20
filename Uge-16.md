@@ -61,3 +61,8 @@
 - Github commit
 - Dokumenter første sprint
 - Planlæg næste sprint
+
+**Resume**
+- Github
+- Dokumenter første sprint
+- Planlagt næste sprint
