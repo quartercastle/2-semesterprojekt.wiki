@@ -9,9 +9,9 @@
 - Påbegynd sprint 
  
 **Resume:**
-- påbegyndt: Sagsåbning GUI Mockup.
-- påbegyndt: simpel persistence system.
-- påbegyndt: implementering af simpel Login. 
+- Påbegyndt: Sagsåbning GUI Mockup.
+- Påbegyndt: simpel persistence system.
+- Påbegyndt: implementering af simpel Login. 
 
 # Onsdag
 
@@ -23,7 +23,8 @@
 
 **Dagsorden:**
 - Status 
-- hvor meget der skal gøres ud af persistence laget
+- Hvor meget der skal gøres ud af persistence laget
+
 **Resume:**
 
 # Torsdag
