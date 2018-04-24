@@ -9,6 +9,9 @@
 - Påbegynd sprint 
  
 **Resume:**
+- påbegyndt: Sagsåbning GUI Mockup.
+- påbegyndt: simpel persistence system.
+- påbegyndt: implementering af simpel Login. 
 
 # Onsdag
 
