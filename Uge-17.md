@@ -22,8 +22,8 @@
 **Forberedelse:**
 
 **Dagsorden:**
-- Vejlednings møde
-
+- Status 
+- hvor meget der skal gøres ud af persistence laget
 **Resume:**
 
 # Torsdag
