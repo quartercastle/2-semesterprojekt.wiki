@@ -17,7 +17,7 @@
 
 **Lokation:**
 
-- Uni
+- Pavillonen 
 
 **Forberedelse:**
 
