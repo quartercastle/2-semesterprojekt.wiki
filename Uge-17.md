@@ -30,6 +30,9 @@
 - Diagrammer
 - Feedback på inceptionsdokument
 
+**Referat:**
+- Find reference til acq arkitektur.
+
 **Resume:**
 - Lasse er syg.
 
