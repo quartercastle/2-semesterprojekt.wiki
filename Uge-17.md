@@ -22,10 +22,16 @@
 **Forberedelse:**
 
 **Dagsorden:**
+- Sprint
+
+**Vejledermøde:**
 - Status 
 - Hvor meget der skal gøres ud af persistence laget
+- Diagrammer
+- Feedback
 
 **Resume:**
+- Lasse er syg.
 
 # Torsdag
 
