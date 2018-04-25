@@ -28,7 +28,7 @@
 - Status 
 - Hvor meget der skal gøres ud af persistence laget
 - Diagrammer
-- Feedback
+- Feedback på inceptionsdokument
 
 **Resume:**
 - Lasse er syg.
