@@ -32,6 +32,8 @@
 
 **Referat:**
 - Find reference til acq arkitektur.
+- Find ud af hvornår vi vil afleverer.
+- Vi skal beslutte hvilke afsnit vi vil arbejde med til første leverance.
 
 **Resume:**
 - Lasse er syg.
