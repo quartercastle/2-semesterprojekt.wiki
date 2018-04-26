@@ -41,11 +41,14 @@
 # Torsdag
  
 **Lokation:**
-
-- UNI kl 10 
+- Frederik
 
 **Forberedelse:**
+- Ingen
 
 **Dagsorden:**
+- Arbejd på sprint
 
 **Resume:**
+- Lasse var i Jylland
+- Niclas var til møde
