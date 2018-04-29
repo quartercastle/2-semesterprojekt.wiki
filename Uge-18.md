@@ -1,3 +1,5 @@
+CEO of the week: Grammefar
+
 # Mandag
 
 **Lokation:**
@@ -12,6 +14,7 @@
 # Tirsdag
 
 **Lokation:**
+Pavillonen, kl. 14
 
 **Forberedelse:**
 
@@ -22,6 +25,7 @@
 # Onsdag
 
 **Lokation:**
+Pavillonen, kl. 8
 
 **Forberedelse:**
 
@@ -32,6 +36,7 @@
 # Torsdag
 
 **Lokation:**
+Pavillonen, kl. 10
 
 **Forberedelse:**
 
