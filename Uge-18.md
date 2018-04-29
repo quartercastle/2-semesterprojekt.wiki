@@ -14,6 +14,7 @@ CEO of the week: Grammefar
 # Tirsdag
 
 **Lokation:**
+
 Pavillonen, kl. 14
 
 **Forberedelse:**
@@ -25,6 +26,7 @@ Pavillonen, kl. 14
 # Onsdag
 
 **Lokation:**
+
 Pavillonen, kl. 8
 
 **Forberedelse:**
@@ -36,6 +38,7 @@ Pavillonen, kl. 8
 # Torsdag
 
 **Lokation:**
+
 Pavillonen, kl. 10
 
 **Forberedelse:**
