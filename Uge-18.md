@@ -9,6 +9,8 @@ CEO of the week: Grammefar
 **Dagsorden:**
 
 **Resume:**
+- Fordelte brugsmønstre  
+- Arbejdede på Case-opening GUI grundlag
 
 
 # Tirsdag
@@ -22,6 +24,7 @@ Pavillonen, kl. 14
 **Dagsorden:**
 
 **Resume:**
+- Færdiggjorde Case-opening GUI-grundlag, så resterende brugsmønstre kan implementeres
 
 # Onsdag
 
