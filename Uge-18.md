@@ -7,6 +7,7 @@ CEO of the week: Grammefar
 **Forberedelse:**
 
 **Dagsorden:**
+- Arbejdet med sprint
 
 **Resume:**
 - Fordelte brugsmønstre  
@@ -22,6 +23,7 @@ Pavillonen, kl. 14
 **Forberedelse:**
 
 **Dagsorden:**
+- Arbejdet med sprint
 
 **Resume:**
 - Færdiggjorde Case-opening GUI-grundlag, så resterende brugsmønstre kan implementeres
@@ -35,6 +37,7 @@ Pavillonen, kl. 8
 **Forberedelse:**
 
 **Dagsorden:**
+- Arbejdet med sprint
 
 **Resume:**
 
