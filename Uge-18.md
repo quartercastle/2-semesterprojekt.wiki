@@ -45,11 +45,13 @@ Pavillonen, kl. 8
 
 **Lokation:**
 
-Pavillonen, kl. 10
+Mødes hos frederik, kl. 10
 
 **Forberedelse:**
 
 **Dagsorden:**
+- Rapport skrivning
+- Retrospective
 
 **Resume:**
 
