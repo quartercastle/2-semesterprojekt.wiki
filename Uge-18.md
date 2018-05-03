@@ -23,7 +23,7 @@ Pavillonen, kl. 14
 **Forberedelse:**
 
 **Dagsorden:**
-- Arbejdet med sprint
+- Arbejde med sprint
 
 **Resume:**
 - Færdiggjorde Case-opening GUI-grundlag, så resterende brugsmønstre kan implementeres
@@ -37,9 +37,10 @@ Pavillonen, kl. 8
 **Forberedelse:**
 
 **Dagsorden:**
-- Arbejdet med sprint
+- Arbejde med sprint
 
 **Resume:**
+- Implementerede save
 
 # Torsdag
 
