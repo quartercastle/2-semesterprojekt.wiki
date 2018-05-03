@@ -64,7 +64,7 @@ Mødes hos frederik, kl. 10
 **Sprint retrospective:**
 
 Positiver:
-- Projektstyring via GitHub har været rigtig godt :heart:
+- Projektstyring via GitHub har været rigtig godt 💯 
 - Kode reviews giver god forståelse af kodebasen som helhed, holder kvaliteten høj, og gør os bedre
 - Tidsplan fra estimater holdt godt, på trods af tabt gruppemedlem  
 - Teamarbejde godt 
