@@ -68,7 +68,7 @@ Positiver:
 - Kode reviews giver god forståelse af kodebasen som helhed, holder kvaliteten høj, og gør os bedre
 - Tidsplan fra estimater holdt godt, på trods af tabt gruppemedlem  
 - Teamarbejde godt 
-- Virkelig god arbejdsmoral
+- Virkelig god arbejdsmoral 🚀 
 - God arbejdsfordeling
 - Gennemgang af ting vi ikke forstår er fedt 
 
