@@ -51,10 +51,6 @@ Pavillonen, kl. 8
 
 **Resume:**
 
-**Sprint retrospective:**
-
-Positiver:
-
 # Fredag
 
 **Lokation:**
