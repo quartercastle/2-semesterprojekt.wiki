@@ -1,4 +1,4 @@
-CEO of the week: VGT
+CEO of the week:
 
 # Mandag
 
