@@ -1,4 +1,4 @@
-CEO of the week:
+CEO of the week: Jeppe 
 
 # Mandag
 
