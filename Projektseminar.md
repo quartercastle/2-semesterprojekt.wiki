@@ -1,6 +1,6 @@
 # Projektseminar
 * Når man gemmer kunne man return en true, hvis der er gemt.
-* Analysemodellen på dansk. 
+* Analysemodellen på dansk. - Done
 * Sekvensdiagrammet - hvem instantierer det Case? Ikke helt tilfreds med at man ikke kan se det. Det vil forventes at vi har det her. Er det sagsbehandler objektet der skal oprette casen eller borgerobjektet? 
 * Når man trykker gem kunne der godt lige ske noget.
 * Savner gennemgang af kontrakt, og et brugsmønster med mere kød på.
