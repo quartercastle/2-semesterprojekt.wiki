@@ -55,6 +55,8 @@ Pavillonen, kl. 8
 
 **Lokation:**
 
+ Pavillonen, kl. 8
+
 **Forberedelse:**
 
 **Dagsorden:**
