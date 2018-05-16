@@ -1,36 +1,41 @@
-CEO of the week: 
+CEO of the week: Frederik
 
 # Mandag
 
 **Lokation:**
+- Arbejd hjemmefra
 
 **Forberedelse:**
 
 **Dagsorden:**
+- Arbejde på uddelegeret opgaver
 
 **Resume:**
+- Vi har hver især arbejdet på uddelegeret arbejde.
 
 # Tirsdag
 
 **Lokation:**
-
-Pavillonen, kl. 08
+- Uni
 
 **Forberedelse:**
 
 **Dagsorden:**
+- Arbejd med sprint opgaver
 
 **Resume:**
+- Vi har arbejdet på sprint opgaver
 
 # Onsdag
 
 **Lokation:**
 
-??, kl. 14
+- Niclas, kl. 14
 
 **Forberedelse:**
 
 **Dagsorden:**
+- Arbejd med sprint.
 
 **Resume:**
 
