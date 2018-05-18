@@ -66,7 +66,7 @@ CEO of the week: Frederik
 
 - status/plan
 - Glæder og sorger (retrospective)
-- skal man skrive enum i analysediagramet. 
+- skal man skrive enum i analysediagramet.
 - Skal der være pakker i analysediagramet.
 - skal borgeren være sekundere aktør.
 - hvordan skal man beskrive at et andet brugesmønster extender et andet brugesmønster.
@@ -74,4 +74,13 @@ CEO of the week: Frederik
 - Rapport afsnit, motivation, formål & mål og målgruppe.
 
 **Referat:**
-- 
+
+- Diskussion af af hvert overafsnit.
+- Vælg brugsmønster og skriv detaljeret implementering til.
+- Vil gerne give feedback undervejs.
+- Hold møde med review gruppe.
+- Skriv emun i analyse som attribute `unit = {Daily, Monthly, Yearly}`.
+- Split analyse til `Security` og `System`
+- Kollisse aktør for borger? Hvis borger for output i en eller anden form er de aktører.
+- Skriv referencer på extensions. Tjek bog.
+- Overblik Brugsmønster skal modelleres som en navigation.
