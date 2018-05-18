@@ -65,7 +65,7 @@ CEO of the week: Frederik
 **Vejlederemøde**
 
 - status/plan
-- Glæder og sorger (re)
+- Glæder og sorger (retrospective)
 - skal man skrive enum i analysediagramet. 
 - Skal der være pakker i analysediagramet.
 - skal borgeren være sekundere aktør.
