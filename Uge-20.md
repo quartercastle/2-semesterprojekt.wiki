@@ -69,3 +69,5 @@ CEO of the week: Frederik
 - hvordan skal man beskrive at et andet brugesmønster extender et andet brugesmønster
 - viser vores diagram at effort holder instanser. 
 - Rapport afsnit, motivation, formål & mål og målgruppe.
+
+**Referat:**
