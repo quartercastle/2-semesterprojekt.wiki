@@ -54,6 +54,7 @@ CEO of the week: Frederik
 **Lokation:**
 
 **Forberedelse:**
+- Arbejd med uddelegeret brugsmønster.
 
 **Dagsorden:**
 - Sprint
