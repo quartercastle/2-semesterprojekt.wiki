@@ -61,8 +61,10 @@ CEO of the week: Frederik
 
 **Vejlederemøde**
 
+- status
 - skal man skrive enum i analysediagramet. 
 - Skal der være pakker i analysediagramet.
 - skal borgeren være sekundere aktør.
 - hvordan skal man beskrive at et andet brugesmønster extender et andet brugesmønster
 - viser vores diagram at effort holder instanser. 
+- Rapport afsnit, motivation, formål & mål og målgruppe.
