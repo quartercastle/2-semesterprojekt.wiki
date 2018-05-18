@@ -84,3 +84,7 @@ CEO of the week: Frederik
 - Kollisse aktør for borger? Hvis borger for output i en eller anden form er de aktører.
 - Skriv referencer på extensions. Tjek bog.
 - Overblik Brugsmønster skal modelleres som en navigation.
+- Modeller User/CaseWorker diagram.
+- Beskrive `<get/set>` hvad betyder det? Hvor har vi fundet det.
+- `Case`Skal være centralt i diagrammet.
+- Tag udgangspunkt i projektforslaget hvis afsnit går igen, skal omformuleres.
