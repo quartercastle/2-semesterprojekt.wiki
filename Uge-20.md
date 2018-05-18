@@ -56,6 +56,8 @@ CEO of the week: Frederik
 **Forberedelse:**
 
 **Dagsorden:**
+- Sprint
+- Øl for science kl 15.30 🍻 
 
 **Resume:**
 
