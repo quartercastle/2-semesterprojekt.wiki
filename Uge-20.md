@@ -65,12 +65,13 @@ CEO of the week: Frederik
 **Vejlederemøde**
 
 - status/plan
-- Glæder og sorger
+- Glæder og sorger (re)
 - skal man skrive enum i analysediagramet. 
 - Skal der være pakker i analysediagramet.
 - skal borgeren være sekundere aktør.
-- hvordan skal man beskrive at et andet brugesmønster extender et andet brugesmønster
-- viser vores diagram at effort holder instanser. 
+- hvordan skal man beskrive at et andet brugesmønster extender et andet brugesmønster.
+- viser vores diagram at effort holder instanser (Victor).
 - Rapport afsnit, motivation, formål & mål og målgruppe.
 
 **Referat:**
+- 
