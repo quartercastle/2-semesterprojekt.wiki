@@ -88,3 +88,5 @@ CEO of the week: Frederik
 - Beskrive `<get/set>` hvad betyder det? Hvor har vi fundet det.
 - `Case`Skal være centralt i diagrammet.
 - Tag udgangspunkt i projektforslaget hvis afsnit går igen, skal omformuleres.
+- Aflever fredag morgen på vejledningsdag, vælg enkelt afsnit.
+- Vejledning næste fredag kl 13.15.
