@@ -80,7 +80,7 @@ CEO of the week: Frederik
 - Vil gerne give feedback undervejs.
 - Hold møde med review gruppe.
 - Skriv emun i analyse som attribute `unit = {Daily, Monthly, Yearly}`.
-- Split analyse til `Security` og `System`
+- Vis pakker på analyse til `Security` og `System`
 - Kollisse aktør for borger? Hvis borger for output i en eller anden form er de aktører.
 - Skriv referencer på extensions. Tjek bog.
 - Overblik Brugsmønster skal modelleres som en navigation.
