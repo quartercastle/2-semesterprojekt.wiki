@@ -61,6 +61,7 @@ CEO of the week: Frederik
 - Øl for science kl 15.30 🍻 
 
 **Resume:**
+- Vi har koblet basen på projektet.
 
 **Vejlederemøde**
 
