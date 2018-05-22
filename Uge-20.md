@@ -80,15 +80,15 @@ CEO of the week: Frederik
 - Diskussion af af hvert overafsnit.
 - Vælg brugsmønster og skriv detaljeret implementering til.
 - Vil gerne give feedback undervejs.
-- Hold møde med review gruppe.
-- Skriv emun i analyse som attribute `unit = {Daily, Monthly, Yearly}`.
-- Vis pakker på analyse til `Security` og `System`
-- Kollisse aktør for borger? Hvis borger for output i en eller anden form er de aktører.
-- Skriv referencer på extensions. Tjek bog.
-- Overblik Brugsmønster skal modelleres som en navigation.
-- Modeller User/CaseWorker diagram.
-- Beskrive `<get/set>` hvad betyder det? Hvor har vi fundet det.
-- `Case`Skal være centralt i diagrammet.
-- Tag udgangspunkt i projektforslaget hvis afsnit går igen, skal omformuleres.
-- Aflever fredag morgen på vejledningsdag, vælg enkelt afsnit.
+- Hold møde med review gruppe. (Frederik)
+- Skriv emun i analyse som attribute `unit = {Daily, Monthly, Yearly}`. (Mads)
+- Vis pakker på analyse til `Security` og `System`. (Mads)
+- Kollisse aktør for borger? Hvis borger for output i en eller anden form er de aktører. (Niclas)
+- Skriv referencer på extensions. Tjek bog. (Jeppe)
+- Overblik Brugsmønster skal modelleres som en navigation. (Nice to have)
+- Modeller User/CaseWorker diagram. (Frederik)
+- Beskrive `<get/set>` hvad betyder det? Hvor har vi fundet det. (Niclas)
+- `Case`Skal være centralt i diagrammet. (Tager vi sammen)
+- Tag udgangspunkt i projektforslaget hvis afsnit går igen, skal omformuleres. (Victor)
+- Aflever fredag morgen på vejledningsdag, vælg enkelt afsnit. (Find ud af)
 - Vejledning næste fredag kl 13.15.
