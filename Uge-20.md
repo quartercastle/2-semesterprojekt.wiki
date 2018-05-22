@@ -38,6 +38,7 @@ CEO of the week: Frederik
 - Arbejd med sprint.
 
 **Resume:**
+- Arbejdede med sprint.
 
 # Torsdag
 
