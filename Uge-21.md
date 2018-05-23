@@ -19,9 +19,10 @@ CEO of the week: Niclas
 
 **Lokation:**
 
-- 
+- Niclas
 
 **Forberedelse:**
+- 
 
 **Dagsorden:**
 
