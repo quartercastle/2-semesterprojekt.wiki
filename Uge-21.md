@@ -12,7 +12,7 @@ CEO of the week: Niclas
 - Gennemgang af feedback fra vejledermøde.
 - Planlægning af nyt sprint.
 
-##Retrospective
+## Retrospective
 **Positive ting**
 * Samarbejde er blevet endnu bedre i forhold til kode reviews og udarbejdelse.
 * Spørgsmål Lone er også blevet mere uddybbende.
