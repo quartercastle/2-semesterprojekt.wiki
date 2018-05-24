@@ -12,8 +12,8 @@ CEO of the week: Niclas
 - Gennemgang af feedback fra vejledermøde.
 - Planlægning af nyt sprint.
 
-**Retrospective**
-## Positive ting
+##Retrospective
+**Positive ting**
 * Samarbejde er blevet endnu bedre i forhold til kode reviews og udarbejdelse.
 * Spørgsmål Lone er også blevet mere uddybbende.
 * Arbjedsmoral, og projektstyring via GIT fungere stadigvæk.
@@ -22,7 +22,7 @@ CEO of the week: Niclas
 * Folk siger deres mening, viser et godt samarbejde.
 * God forklaring af hvad folk laver.
 
-## Kan forbedres
+**Kan forbedres**
 * Overholde sprints, samt tidsplan.
 * Bedre analyse af foreliggende opgaver, f.eks. med DB-integrationen og restruktureringen, der faldt uden for sprint backloggen.
 * Koden er blevet mindre overskuelig.
