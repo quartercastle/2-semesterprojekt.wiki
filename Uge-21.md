@@ -12,6 +12,23 @@ CEO of the week: Niclas
 - Gennemgang af feedback fra vejledermøde.
 - Planlægning af nyt sprint.
 
+** Retrospective
+## Positive ting
+* Samarbejde er blevet endnu bedre i forhold til kode reviews og udarbejdelse.
+* Spørgsmål Lone er også blevet mere uddybbende.
+* Arbjedsmoral, og projektstyring via GIT fungere stadigvæk.
+* Har fået lavet mange diagrammer, og det var godt vi fik styr på dem.
+* Vejledning er blevet bedre.
+* Folk siger deres mening, viser et godt samarbejde.
+* God forklaring af hvad folk laver.
+
+## Kan forbedres
+* Overholde sprints, samt tidsplan.
+* Bedre analyse af foreliggende opgaver, f.eks. med DB-integrationen og restruktureringen, der faldt uden for sprint backloggen.
+* Koden er blevet mindre overskuelig.
+* Skrivelsen på rapporten kan forbedres. 
+* Sprint var måske lidt for optimistisk.
+
 **Resume:**
 - Vi har arbejdet på sprint opgaver
 
@@ -22,16 +39,22 @@ CEO of the week: Niclas
 - Niclas
 
 **Forberedelse:**
-- 
+- Færdiggørelse af individuelle sprints.
 
 **Dagsorden:**
+- Standup meeting.
+- Færdiggøre DB integration.
+- Reviewe DB integration.
+- Rapportskrivning
 
 **Resume:**
-
+- DB integrationer blev færdiggjort.
+- Rapportskrivning uddellegeret.
 
 # Torsdag
 
 **Lokation:**
+- Victor
 
 **Forberedelse:**
 
