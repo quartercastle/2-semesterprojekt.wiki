@@ -73,6 +73,6 @@ CEO of the week: Niclas
 **Resume:**
 
 **Vejlederemøde**
-
+- Kilder, i starten af afsnit?
 
 **Referat:**
