@@ -57,22 +57,30 @@ CEO of the week: Niclas
 - Victor
 
 **Forberedelse:**
+- Skrive på individuelle afsnit til rapport
 
 **Dagsorden:**
+- Rapportskrivning.
 
 **Resume:**
+- Halvejs med Design i rapport.
+- Halvejs med analyse i rapport.
 
 # Fredag
 
 **Lokation:**
+- SDU
 
 **Forberedelse:**
+- Send mail med PDF til Lone
 
 **Dagsorden:**
 
 **Resume:**
 
 **Vejlederemøde**
+- Status/plan
 - Kilder, i starten af afsnit?
+- Feedback på afsnit i rapport.
 
 **Referat:**
