@@ -81,6 +81,26 @@ CEO of the week: Niclas
 **Vejlederemøde**
 - Status/plan
 - Kilder, i starten af afsnit?
+Det betragtes som almen viden, når det er lærerbogs materiale vises det i litteraturlisten.
+Ellers skal det opføres.
+Syntes ikke der skal laves fodnoter. Ulempe ved fodnote er at det afleder fra teksten.
+Tilføj direkte kilder inde i teksten, der kan slås op.
+- Organisation og ledelse skal ikke med.
+- Ret indledning i forhold til OL.
 - Feedback på afsnit i rapport.
 
 **Referat:**
+- Status/plan
+- Kilder, i starten af afsnit?
+Det betragtes som almen viden, når det er lærerbogs materiale vises det i litteraturlisten.
+Ellers skal det opføres.
+Syntes ikke der skal laves fodnoter. Ulempe ved fodnote er at det afleder fra teksten.
+Tilføj direkte kilder inde i teksten, der kan slås op.
+- Organisation og ledelse skal ikke med.
+- Ret indledning i forhold til OL.
+- Feedback på afsnit i rapport.
+- Det er vigtigt at det er anvendt teori.
+- Ikke kald det system kun hvis det er det hele.
+- Tag hele diagrammer først og derfra beskriv de enkelte delelementer.
+- Overvej at smid noget GDPR fra supplerende krav over i analysen, fordi er det ikke mere en del af analysen.
+- Smid designklassediagrammet ind i starten af den statiske designmodel. 
