@@ -103,4 +103,10 @@ Tilføj direkte kilder inde i teksten, der kan slås op.
 - Ikke kald det system kun hvis det er det hele.
 - Tag hele diagrammer først og derfra beskriv de enkelte delelementer.
 - Overvej at smid noget GDPR fra supplerende krav over i analysen, fordi er det ikke mere en del af analysen.
-- Smid designklassediagrammet ind i starten af den statiske designmodel. 
+- Smid designklassediagrammet ind i starten af den statiske designmodel.
+- "Vi har fx. lagt vægt på at denne brugerAdm. klasse har en..." etc.
+- Vi brugte de detaljerede brugsmønstre til at finde klasserne.
+- Statiske view eller statiske model?
+- Don't tell it - show it!
+- Først beskriv & vis, derefter bring resultatet.
+- Kvalitetskontrol i "Test" afsnit, review af inception og af samlede rapport.
